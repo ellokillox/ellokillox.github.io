@@ -1,0 +1,52 @@
+# Free n8n & MCP resources — MedicPC
+
+> Two free, MIT-licensed tools for lead generation published on this host (one n8n workflow and one MCP
+> server), plus a free printable sample. The paid products are printable activity books, sold from
+> https://b2b.medicpc51.cl in Chilean pesos.
+
+Everything here is measured, not estimated: the workflow numbers come from a clean n8n 3.0.0 instance and
+the printable figures come from the same packaging manifest the store validates.
+
+## Free pieces on this host
+
+- [n8n workflow: find local businesses without a website](https://ellokillox.github.io/n8n-lead-finder/): 9 executable
+  nodes (14 with sticky notes), **only core n8n nodes** plus the Google Places API (New) —
+  no community nodes, no SerpAPI, no Apify. It pages through Places, keeps the businesses that have no
+  `websiteUri`, and writes a 14-column sheet. The JSON is downloadable at
+  https://ellokillox.github.io/n8n-lead-finder/Find-local-businesses-without-a-website-in-any-city.json (sha256
+  3ef75603f350a9ee…). Verified by 13 assertions and importing 15/15
+  in a clean instance; the second run does not duplicate rows.
+- [MCP server `mcp-local-leads`](https://ellokillox.github.io/mcp-local-leads/): Python standard library only, MIT. Ask an AI
+  client for local businesses without a website and get the list back, plus a CSV. It only searches; the
+  pipeline (scoring, enrichment, CRM sync) is the paid kit.
+- [Free printable sample (ES)](https://b2b.medicpc51.cl/imprimibles-gratis/): an 8-page A4 PDF that includes 6 printable
+  sheets (2 from each of the three activity books), with a cover and a closing page; no sign-up. English
+  sample of 4 mandala sheets at https://b2b.medicpc51.cl/free-printables/.
+
+## Paid products (printables, instructions in Spanish)
+
+| Product | Pages (per PDF) | Price | Page |
+|---|---|---|---|
+| Mandalas Geométricas — 30 láminas para colorear | 33 | $4.990 CLP | https://b2b.medicpc51.cl/mandalas/ |
+| Cuaderno de Actividades 5 a 8 años — 22 actividades, 29 páginas | 29 | $4.490 CLP | https://b2b.medicpc51.cl/cuaderno/ |
+| Mente Activa — 24 pasatiempos para adultos mayores | 51 | $4.490 CLP | https://b2b.medicpc51.cl/mente-activa/ |
+| Pack Completo — 113 páginas para imprimir (3 cuadernos) | 113 | $9.990 CLP | https://b2b.medicpc51.cl/pack-completo/ |
+
+Each ZIP contains an A4 PDF, a US Letter PDF, a print checklist, the licence file and PNG previews of real
+pages. Measured: vector line art, minimum stroke 0.8 pt, at least 12 mm of clear margin on every page, and
+ink coverage between 2.16 % and 8.31 % of the sheet area depending on the page.
+
+Payment is by Chilean bank transfer from https://b2b.medicpc51.cl/orden; the download link is signed and sent by email after
+the transfer is confirmed. There is no card checkout and the receipt is **not a Chilean tax document**.
+Licence: print as often as you like for home, classroom or clinic use; no resale, no republication.
+
+## What these tools do not do
+
+- They do not scrape Google or use a proxy: they call the official Places API (New), billed to the user's
+  own Google Cloud account.
+- They store nothing: the free workflow writes to the user's own Google Sheet.
+- No promises of revenue, results or health effects anywhere on this host.
+
+## Contact
+
+medicpc51@gmail.com · Store: https://b2b.medicpc51.cl/ · Blog: https://b2b.medicpc51.cl/blog/
