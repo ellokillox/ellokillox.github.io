@@ -31,7 +31,7 @@ the printable figures come from the same packaging manifest the store validates.
 | Cuaderno de Actividades 5 a 8 años — 22 actividades, 29 páginas | 29 | $4.490 CLP | https://b2b.medicpc51.cl/cuaderno/ |
 | Mente Activa — 24 pasatiempos para adultos mayores | 51 | $4.490 CLP | https://b2b.medicpc51.cl/mente-activa/ |
 | Sopas de Letras — 30 temas (letra grande) | 48 | $4.490 CLP | https://b2b.medicpc51.cl/sopas-de-letras/ |
-| Pack Completo — 113 páginas para imprimir (3 cuadernos) | 113 | $9.990 CLP | https://b2b.medicpc51.cl/pack-completo/ |
+| Pack Completo — 161 páginas para imprimir (4 cuadernos) | 161 | $12.990 CLP | https://b2b.medicpc51.cl/pack-completo/ |
 
 Each ZIP contains an A4 PDF, a US Letter PDF, a print checklist, the licence file and PNG previews of real
 pages. Measured: vector line art, minimum stroke 0.8 pt, at least 12 mm of clear margin on every page, and
