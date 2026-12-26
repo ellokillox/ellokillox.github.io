@@ -14,7 +14,7 @@ the printable figures come from the same packaging manifest the store validates.
   no community nodes, no SerpAPI, no Apify. It pages through Places, keeps the businesses that have no
   `websiteUri`, and writes a 14-column sheet. The JSON is downloadable at
   https://ellokillox.github.io/n8n-lead-finder/Find-local-businesses-without-a-website-in-any-city.json (sha256
-  3ef75603f350a9ee…). Verified by 13 assertions and importing 15/15
+  7d06a54330c7d98d…). Verified by 13 assertions and importing 15/15
   in a clean instance; the second run does not duplicate rows.
 - [MCP server `mcp-local-leads`](https://ellokillox.github.io/mcp-local-leads/): Python standard library only, MIT. Ask an AI
   client for local businesses without a website and get the list back, plus a CSV. It only searches; the
